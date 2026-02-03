@@ -1,0 +1,101 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python packaging
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# =========================
+# Django
+# =========================
+# Local database
+db.sqlite3
+
+# Django migrations (keep structure, ignore compiled)
+**/migrations/*.pyc
+**/migrations/__pycache__/
+
+# Collected static files
+staticfiles/
+
+# Media uploads (never commit PHI)
+media/
+
+# =========================
+# Secrets & Environment
+# =========================
+.env
+.env.*
+*.env
+secrets.json
+
+# Django settings overrides
+local_settings.py
+
+# =========================
+# Logs & Observability
+# =========================
+*.log
+logs/
+*.out
+
+# =========================
+# Testing & Coverage
+# =========================
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.tox/
+
+# =========================
+# IDEs & Editors
+# =========================
+# VS Code
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# =========================
+# OS files
+# =========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Build / Dist
+# =========================
+build/
+dist/
+
+# =========================
+# Docs build artifacts
+# =========================
+docs/_build/
+
+# =========================
+# Misc
+# =========================
+.cache/
+.tmp/
+temp/
